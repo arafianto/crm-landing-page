@@ -1,0 +1,26 @@
+---
+import Nav from '../components/Nav.astro';
+import Banner from '../components/Banner.astro';
+import Badge from '../components/Badge.astro';
+import Mockup from '../assets/Mockup.png';
+import { Image } from 'astro:assets';
+import LogoTestimonial from '../layouts/LogoTestimonial.astro';
+---
+<Banner />
+<Nav />
+<!-- Hero -->
+<div class="flex flex-col justify-center items-center py-15">
+    <Badge />
+    <div class="flex flex-col mt-8 px-10 justify-center items-center gap-8 text-center mx-auto ">
+        <h1 class="text-8xl tracking-tighter font-semibold w-4xl">Customer relationship magic.</h1>
+        <p class="text-xl text-black/50 w-[550px] ">Powerful, flexible and data-driven, Attio makes it easy to build the exact CRM your business needs.</p>
+        <div class="flex flex-row gap-4">
+            <button class="py-2 px-4 bg-black text-white rounded-xl border-white/20 border-2 tracking-wide">Start for Free</button>
+            <button class="py-2 px-4 text-black border-2 border-black/15 rounded-xl tracking-wide">Talk to sales</button>
+        </div>
+    </div>
+
+    <Image src={Mockup} alt="Mockup" class=""/>
+</div>
+<!-- Logo Testimonial -->
+<LogoTestimonial />
